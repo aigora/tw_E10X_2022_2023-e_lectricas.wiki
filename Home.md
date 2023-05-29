@@ -36,6 +36,13 @@ Se ha escogido esta función porque permite borrar datos de un fichero al abrir 
 Para acceder a los ficheros y ver qué es lo que hay almacenado en ellos se usa la siguiente función:	imprimir_archivo_pantalla("guardado_de_calculos_estadisticos_globales.txt");						imprimir_archivo_pantalla("guardado_de_calculos_estadisticos_mensuales.txt");
 Esta función recorre leyendo carácter y número y mientras se está leyendo el fichero va imprimiendo en el compilador.
 
+Si el usuario pulsa el 5, se pedirá al usuario que introduzca un número del 0-16 según la energía que desee. Después de haber seleccionado el tipo de energía, se le pide que seleccione si desea ordenar los valores de manera ascendente o descendente. Una vez finalizado, se le preguntará si desea cerrar sesión.
+Esto se realiza con las funciones:
+void ordenacion_maximo(int filas,tipos *energias); 
+void ordenacion_minimo(int filas,tipos *energias);
+Las funciones "ordenación mínimo" y "ordenación máximo" recorren la fila correspondiente a la energía seleccionada y realizan una ordenación de los valores (de menor a mayor o de mayor a menor según la función que seleccione el usuario) intercambiando los elementos según sea necesario para obtener el orden deseado. Al finalizar, imprimen los valores ordenados en pantalla.
+
+
 El sexto case, realiza el cálculo de máximo y mínimos. Los pasos que sigue el programa son:
 Pregunta si se quiere calcular un máximo o un mínimo
 Se imprime el menú : menu_maximos_y_minimos(); y se desarrollará las distintas opciones de ese menú en función de si se pulse una u otra opción. Así mediante las siguientes funciones se calcularán los máximos y los mínimos: 
