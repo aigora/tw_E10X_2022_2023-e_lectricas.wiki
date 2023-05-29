@@ -22,3 +22,37 @@ Rango: Se utiliza para describir la amplitud del conjunto de datos.
 Moda: Representa el valor más repetido del conjunto de datos.
 
 
+El tercer case, realiza guardar datos en el programa. Los pasos que sigue el programa son:
+Si se desean guardar los datos se guardan pulsando 1 sino se pulsa 2 y no se guardan.
+La función que participa en el guardado de datos es:
+void guardado_de_datos(char *tipo_calc, float datos,  char* archivo)
+Esta permite guardar datos en un fichero que le pasemos junto a los datos que se quieran guardar como es un char para el tipo de cálculo que se quiera guardar y el float para el resultado del cálculo.
+La implementación de la función se realiza de la siguiente manera en caso de guardado de datos mensuales: guardado_de_datos(nombre_calculo,mediana2_tipo_energia, "guardado_de_calculos_estadisticos_mensuales.txt");
+La implementación de la función se realiza de la siguiente manera en caso de guardado de datos mensuales:guardado_de_datos(nombre_calculo,moda_glob, "guardado_de_calculos_estadisticos_globales.txt");
+Los datos se guardan de la siguiente manera primero el tipo de cálculo que se ha realizado, es decir, si es mediana,moda,desviación y seguidamente el resultado del cálculo.
+La función que participa en el borrado de datos:
+void vaciar_archivo(char* archivo)
+Se ha escogido esta función porque permite borrar datos de un fichero al abrir y cerrar el fichero en modo escritura sin escribir en él.
+Para acceder a los ficheros y ver qué es lo que hay almacenado en ellos se usa la siguiente función:	imprimir_archivo_pantalla("guardado_de_calculos_estadisticos_globales.txt");						imprimir_archivo_pantalla("guardado_de_calculos_estadisticos_mensuales.txt");
+Esta función recorre leyendo carácter y número y mientras se está leyendo el fichero va imprimiendo en el compilador.
+
+El sexto case, realiza el cálculo de máximo y mínimos. Los pasos que sigue el programa son:
+Pregunta si se quiere calcular un máximo o un mínimo
+Se imprime el menú : menu_maximos_y_minimos(); y se desarrollará las distintas opciones de ese menú en función de si se pulse una u otra opción. Así mediante las siguientes funciones se calcularán los máximos y los mínimos: 
+float valor_maximo(int filas,int columnas,int filas2,int columnas2,tipos *energias);
+float valor_minimo(int filas,int columnas,int filas2,int columnas2,tipos *energias);
+Se podrá realizar máximos y mínimos mensuales, en un periodo de meses o globales.
+-La función funciona se implementa de la siguiente manera en caso de hacer un máximo o mínimo mensual:
+max_year=valor_maximo(0,z-1,16,z,energias);
+min_year=valor_minimo(0,z-1,16,z,energias);
+En estas funciones z es el número del mes que introduce el usuario.
+-En caso de hacer un máximo o mínimo entre periodos:
+min_year=valor_minimo(0,z,16,f,energias);
+max_year=valor_maximo(0,z,16,f,energias);
+En estas funciones z y f son los números de los meses que constituyen el periodo en el cual se quieren ver los máximos o los mínimos.
+-En caso de hacer un máximo o mínimo entre periodos:
+min_total=valor_minimo(0,0,16,24,energias);	
+max_total=valor_maximo(0,0,16,24,energias);
+Se ha escogido esta función porque se pueden cambiar los límites de los datos y así poder calcular el máximo en cualquier fila o columna. Además que con tipos *energias se permite trabajar con la estructura donde se han almacenado los datos.
+
+
