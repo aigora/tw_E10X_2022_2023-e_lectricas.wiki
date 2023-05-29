@@ -118,7 +118,7 @@ Si el usuario escoge la opción 2 se le preguntará qué año y qué mes quiere,
 Si escoge la opción 3 se le pedirá que ingrese el tipo de energía y para ello deberá escoger un número entre el 1 y el 17 ,si se introduce un número que no esté entre esos valores  aparecerá el siguiente mensaje por pantalla: Opcion invalida.
 
 
-El **octavo case, **permite imprimir los datos guardados en los ficheros que almacenan datos de cálculos estadísticos. Los pasos que sigue el programa son:
+El **octavo case** permite imprimir los datos guardados en los ficheros que almacenan datos de cálculos estadísticos. Los pasos que sigue el programa son:
 Si el usuario pulsa 1 se imprimirán los datos y si pulsa 2 se sale de la consulta de datos.
 Se usará la siguiente función  void imprimir_archivo_pantalla(char* archivo);
 Esta función recorrerá los archivos y se irá imprimiendo en el compilador los datos que había almacenados en el fichero. 
