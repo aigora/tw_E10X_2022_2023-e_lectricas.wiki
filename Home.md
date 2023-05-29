@@ -38,13 +38,19 @@ La carga de datos se realizará mediante la siguiente función void carga_de_dat
 2. Aumentar el tamaño de “energías” para guardar los nuevos datos.
 (declaramos los contadores i, j, y la variable n=23)
 3. Inicia un bucle que se ejecuta “tam” veces. 
+
 4. Los pasos que sigue en este for son:
+
 4.1. imprimir el mensaje “datos para el nuevo registro "X", donde "X" representa el número de registro actual.
+
 4.2. Solicitar al usuario que ingrese el tipo de energía, mostrando en la pantalla el mensaje “ingrese el tipo de energía”.
+
 4.3. Solicitar al usuario que ingrese la fecha (primero introduciendo el mes y luego el año)
+
 4.4. Solicita al usuario que introduzca la cantidad generada para cada hora del día. Utiliza un bucle for anidado. Este for se ejecuta un total de 24 veces. Cada vez que se ejecuta el bucle for solicita al usuario que ingrese la cantidad generada para cada hora.
 Todas estas solicitudes del bucle, permiten al usuario ingresar los datos necesarios para cada nuevo registro.
 actualiza el valor de "n" (sumandole “tam”)
+
 5. Imprime el mensaje "los nuevos datos se han agregado correctamente".
 Así termina el segundo case
 
