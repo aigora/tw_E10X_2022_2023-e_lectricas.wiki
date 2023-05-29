@@ -55,4 +55,17 @@ min_total=valor_minimo(0,0,16,24,energias);
 max_total=valor_maximo(0,0,16,24,energias);
 Se ha escogido esta función porque se pueden cambiar los límites de los datos y así poder calcular el máximo en cualquier fila o columna. Además que con tipos *energias se permite trabajar con la estructura donde se han almacenado los datos.
 
+El octavo case, permite imprimir los datos guardados en los ficheros que almacenan datos de cálculos estadísticos. Los pasos que sigue el programa son:
+Si el usuario pulsa 1 se imprimirán los datos y si pulsa 2 se sale de la consulta de datos.
+Se usará la siguiente función  void imprimir_archivo_pantalla(char* archivo);
+Esta función recorrerá los archivos y se irá imprimiendo en el compilador los datos que había almacenados en el fichero. 
+
+
+
+Los cambios de menús se realizarán mediante la siguiente manera:
+int cerrar(int k);//cerrados de sesión y menú
+Se usa la función anterior ya que permite mediante la pulsación de 1 o 2 seguir en el programa o cambiar de acción en él.
+
+La dinámica del sistema se realiza mediante un bucle do while.
+
 
