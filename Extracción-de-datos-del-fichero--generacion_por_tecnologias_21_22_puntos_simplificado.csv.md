@@ -1,4 +1,4 @@
-El guardado de datos del fichero generacion_por_tecnologias_21_22_puntos_simplificado.csv. En este únicamente se han cambiado las tildes.
+El guardado de datos del fichero generacion_por_tecnologias_21_22_puntos_simplificado.csv. En este únicamente se han cambiado las tildes y los espacios entre palabras se han sustituido por guiones.
 
 Se realiza por un lado la lectura de datos en dos funciones una para leer fechas y otra para leer los datos de tipos de energías y las cantidades generadas. A su vez al leerlas mediante esas funciones se irán almacenando en una estructura denominada tipos y fechas.
 typedef struct{
