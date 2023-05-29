@@ -14,11 +14,11 @@ Si el usuario pulsa 1 se accede a Cálculos estadísticos donde aparecerá nueva
 Este menú funciona de igual manera que el anterior.
 Para realizar los  cálculos estadísticos se ha tomado como datos la cantidad de energía generada. 
 El usuario podrá decidir entre  los siguientes cálculos:
-Media
-Mediana
-Varianza
-Desviación típica
-Rango
-Moda
+Media : Es una medida de tendencia central y sirve para representar un valor típico del conjunto total de datos.
+Mediana: Se utiliza para determinar el valor central de un conjunto de datos.
+Varianza: La varianza indica que tan alejados se encuentran valores respecto de la media
+Desviación típica: Indica la dispersión o variabilidad de un conjunto de datos respecto a su media. 
+Rango: Se utiliza para describir la amplitud del conjunto de datos.
+Moda: Representa el valor más repetido del conjunto de datos.
 
 
