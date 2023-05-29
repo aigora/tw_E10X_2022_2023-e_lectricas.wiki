@@ -1,6 +1,6 @@
 El guardado de datos del fichero generacion_por_tecnologias_21_22_puntos_simplificado.csv. En este únicamente se han cambiado las tildes.
 
-Se realiza por un lado la lectura de datos en dos funciones una para leer fechas y otra para leer los datos de tipos de energías y las cantidades generadas.A su vez al leerlas mediante esas funciones se irán almacenando en una estructura denominada tipos y fechas.
+Se realiza por un lado la lectura de datos en dos funciones una para leer fechas y otra para leer los datos de tipos de energías y las cantidades generadas. A su vez al leerlas mediante esas funciones se irán almacenando en una estructura denominada tipos y fechas.
 typedef struct{
 	int month;
 	int year;
@@ -15,7 +15,7 @@ void guardar_datos_generacion_energias(tipos*datos);
 void guardar_datos_generacion_fechas(fecha*f);
 
 El guardado de los datos se realiza de la siguiente manera.
-Primero se guardaran los datos de los tipos de energías y cantidades generadas mediante la siguiente función void guardar_datos_generacion_energias(tipos*datos);.Para ello nos situaremos con fseek para ver los bytes a partir de los cuales se va a leer. Estos bytes se han ido ajustando imprimiendo en el main todos los datos hasta ajustar con Hidráulica como el primer componente.Y posteriormente mediante un bucle while se irá recorriendo línea a línea y almacenando los datos en la estructura de datos.
+Primero se guardaran los datos de los tipos de energías y cantidades generadas mediante la siguiente función void guardar_datos_generacion_energias(tipos*datos);. Para ello nos situaremos con fseek para ver los bytes a partir de los cuales se va a leer. Estos bytes se han ido ajustando imprimiendo en el main todos los datos hasta ajustar con Hidráulica como el primer componente. Y posteriormente mediante un bucle while se irá recorriendo línea a línea y almacenando los datos en la estructura de datos.
     fseek(pf, 390, SEEK_SET);//situarnos en el fichero para que comience a leer y almacenar
  pos = ftell(pf);
     //printf("La posición actual del puntero es %ld bytes.\n", pos);
