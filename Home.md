@@ -1,4 +1,13 @@
 En este trabajo se han analizado los datos de un fichero que contenía los datos de generación de energía según las distintas formas de obtención en los meses de los años 2021 y 2022.
+
+
+OBJETIVOS 
+En este trabajo se busca realizar el estudio de los datos de la cantidad de energía producida por diferentes medios, realizando cálculos estadísticos tanto globales como mensuales, añadir nuevos datos , imprimir los datos del fichero, cálculo de los valores máximos y mínimos de los distintos tipos de energías por individual y en conjunto, dando la posibilidad al usuario de seleccionar la tarea a realizar en un menú de opciones.
+
+
+
+
+
 Al iniciar el programa aparece en pantalla un menú de opciones para que el usuario pueda seleccionar la acción que quiera realizar.
 El menú ofrece las siguientes opciones:
 Cálculos estadísticos
